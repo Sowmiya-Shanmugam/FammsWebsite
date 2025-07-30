@@ -9,38 +9,32 @@ function showDeal(dealNumber) {
     });
 }
 
+
+ 
+ 
+  const menuToggle = document.getElementById('menuToggle');
+  const menuClose = document.getElementById('menuClose');
+  const navLinks = document.getElementById('navLinks');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.add('show');
+    menuToggle.classList.add('hide');
+    menuClose.classList.add('show');
+  });
+
+  menuClose.addEventListener('click', () => {
+    navLinks.classList.remove('show');
+    menuToggle.classList.remove('hide');
+    menuClose.classList.remove('show');
+  });
+
   
-function toggleMenu() {
-  const sidebar = document.getElementById("sidebar");
-  sidebar.classList.toggle("open");
 
-}
-
-const sideCloseBtn = document.getElementById('sideClose');
-
-sideCloseBtn.addEventListener('click', ()=>{
-  sidebar.classList.remove("open");
-
-})
+  
 
 
-/*function toggleMenu() {
-  const navItems = document.querySelector(".nav-items");
-  navItems.classList.toggle("active");
-}*/
-
-  /*function toggleMenu() {
-    document.getElementById('nav-links').classList.toggle('active');
-  }*//*
-  function toggleMenu() {
-    const nav = document.getElementById('nav-links');
-    if (nav.style.display === 'flex') {
-        nav.style.display = 'none';
-    } else {
-        nav.style.display = 'flex';
-    }
-}*/
+ 
+ 
 
 
-
-
+ 
